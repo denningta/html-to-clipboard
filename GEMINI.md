@@ -31,6 +31,17 @@ cargo run
 
 This will compile and run the `main.rs` file. After execution, the HTML content will be available in your system's clipboard.
 
+### Building the DLL (Windows x64)
+
+To generate a `.dll` file for Windows x64, run the following command:
+
+```bash
+cargo build --release --target x86_64-pc-windows-msvc
+```
+
+**Note:** If you haven't already, you may need to add the Windows target to your Rust toolchain by running:
+`rustup target add x86_64-pc-windows-msvc`
+
 ## Development Conventions
 
 *   **Dependencies:** The project uses `arboard` for clipboard functionality. Dependencies are managed via `Cargo.toml`.
